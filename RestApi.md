@@ -27,8 +27,8 @@ Estado: 200 Ok
 * Usuario completo con Token en JSON 
 
 Ejemplo:  
-
-	{
+```JSON
+{
 	  "class": "server.Usuario",
 	  "id": 3,
 	  "activo": true,
@@ -42,8 +42,8 @@ Ejemplo:
 	  "telefono": "45544849",
 	  "token": "D9EKBP7M2IFPODH",
 	  "username": "diego"
-	}
-
+}
+```
 
 Login FB
 ========
@@ -62,8 +62,8 @@ Devuelve
 * Usuario completo con token en JSON
 
 Ejemplo:
-
-    {
+```JSON
+{
     "class": "server.Usuario",
     "id": 1,
     "activo": true,
@@ -77,4 +77,5 @@ Ejemplo:
     "telefono": "112345600",
     "token": "JIN047TL4WZ1W33",
     "username": "diegomeller"
-    }
+}
+```
