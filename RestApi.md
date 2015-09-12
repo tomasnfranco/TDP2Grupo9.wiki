@@ -79,3 +79,5 @@ Ejemplo:
     "username": "diegomeller"
 }
 ```
+
+Si el usuario esta inactivo devuelve el estado **401**
