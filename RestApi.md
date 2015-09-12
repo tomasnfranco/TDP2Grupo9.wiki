@@ -28,21 +28,21 @@ Estado: 200 Ok
 
 Ejemplo:  
 
-    {   
-    "class": "server.Usuario",   
-    "id": 3,   
-    "activo": true,   
-    "autoPublicar": false,   
-    "direccion": "paseo colon 850",   
-    "email": null,   
-    "facebookId": 44654654564654,   
-    "latitud": 0,   
-    "longitud": 0,   
-    "password": null,    
-    "telefono": "45544849",    
-    "token": 0,   
-    "username": null   
-    }
+	{
+	  "class": "server.Usuario",
+	  "id": 3,
+	  "activo": true,
+	  "autoPublicar": false,
+	  "direccion": "paseo colon 850",
+	  "email": null,
+	  "facebookId": 44654654564654,
+	  "latitud": 0,
+	  "longitud": 0,
+	  "password": null,
+	  "telefono": "45544849",
+	  "token": "",
+	  "username": "diego"
+	}
 
 
 Login FB
