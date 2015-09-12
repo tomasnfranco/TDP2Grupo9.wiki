@@ -1,0 +1,79 @@
+Registración
+============
+
+Url: /api/usuario
+
+Method: **POST**
+
+Parámetros:
+-----------
+
+* facebookId
+* telefono
+* direccion
+
+Parámetros optativos:
+---------------------
+
+* username
+* latitud
+* longitud
+* autoPublicar
+
+Devuelve
+--------
+
+Estado: 200 Ok
+* Usuario completo en JSON
+
+Ejemplo:
+`
+{
+  "class": "server.Usuario",
+  "id": 3,
+  "activo": true,
+  "autoPublicar": false,
+  "direccion": "paseo colon 850",
+  "email": null,
+  "facebookId": 44654654564654,
+  "latitud": 0,
+  "longitud": 0,
+  "password": null,
+  "telefono": "45544849",
+  "token": 0,
+  "username": null
+}`
+
+Login FB
+========
+
+Url: /api/usuario/login
+
+Method: **POST**
+
+Parametros:
+-----------
+
+* facebookId
+
+Devuelve
+--------
+* Usuario completo con token en JSON
+
+Ejemplo:
+`{   
+  "class": "server.Usuario",  
+  "id": 1,  
+  "activo": false,  
+  "autoPublicar": false,  
+  "direccion": "Paseo Colon 850",  
+  "email": null,  
+  "facebookId": 1156897635,  
+  "latitud": 0,  
+  "longitud": 0,  
+  "password": null,  
+  "telefono": "112345600",  
+  "token": 123456789,  
+  "username": "diegomeller"  
+}
+`
