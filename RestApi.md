@@ -23,7 +23,7 @@ Parámetros optativos:
 Devuelve
 --------
 
-Estado: 200 Ok
+Estado: 201 Created
 * Usuario completo con Token en JSON 
 
 Ejemplo:  
@@ -59,6 +59,7 @@ Parametros:
 
 Devuelve
 --------
+Estado: 200 Ok
 * Usuario completo con token en JSON
 
 Ejemplo:
@@ -80,4 +81,4 @@ Ejemplo:
 }
 ```
 
-Si el usuario esta inactivo devuelve el estado **401**
+Si el usuario esta inactivo devuelve el estado **401 Unauthorized**
