@@ -24,7 +24,7 @@ Devuelve
 --------
 
 Estado: 200 Ok
-* Usuario completo en JSON
+* Usuario completo con Token en JSON 
 
 Ejemplo:  
 
@@ -40,7 +40,7 @@ Ejemplo:
 	  "longitud": 0,
 	  "password": null,
 	  "telefono": "45544849",
-	  "token": "",
+	  "token": "D9EKBP7M2IFPODH",
 	  "username": "diego"
 	}
 
