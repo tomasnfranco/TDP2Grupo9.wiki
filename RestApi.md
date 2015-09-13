@@ -5,16 +5,16 @@
 
 ## Parámetros:
 
-* facebookId
-* telefono
-* direccion
+* facebookId = \<int\>
+* telefono = \<string\>
+* direccion = \<string\>
 
-### Parámetros optativos:
+### Parámetros optativos (Por Defecto):
 
-* username = 'NEWBIE\<id\>'
-* latitud = 0
-* longitud = 0
-* autoPublicar = false
+* username = \<string\> ("NEWBIE\<id\>")
+* latitud = \<int\> (0)
+* longitud = \<int\> (0)
+* autoPublicar = \<boolean\> (false)
 
 ## Devuelve
 
@@ -47,7 +47,7 @@
 
 ## Parámetros:
 
-* facebookId
+* facebookId = \<int\>
 
 ## Devuelve
 
@@ -82,7 +82,7 @@ Si el usuario esta inactivo devuelve el estado **401 UNAUTHORIZED**
 
 ## Parametros
 
-* token
+* token = \<string\>
 
 ## Devuelve
 
