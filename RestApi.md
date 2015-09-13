@@ -11,7 +11,7 @@
 
 ### Parámetros optativos:
 
-* username = 'NEWBIE<id>'
+* username = 'NEWBIE\<id\>'
 * latitud = 0
 * longitud = 0
 * autoPublicar = false
