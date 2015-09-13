@@ -81,4 +81,20 @@ Ejemplo:
 }
 ```
 
-Si el usuario esta inactivo devuelve el estado **401 Unauthorized**
+Si el usuario esta inactivo devuelve el estado **401 UNAUTHORIZED**
+
+# Logout
+
+Url: /api/usuario/logout
+
+Method: **DELETE**
+
+## Parametros
+
+* token
+
+## Devuelve
+
+Estado: 200 OK
+
+Si el token no es correcto devuelve el estado **404 NOT FOUND**
