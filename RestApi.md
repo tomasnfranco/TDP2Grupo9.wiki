@@ -1,32 +1,27 @@
-Registración
-============
+# Registración
 
-Url: /api/usuario
+* Url: */api/usuario*
+* Method: **POST**
 
-Method: **POST**
-
-Parámetros:
------------
+## Parámetros:
 
 * facebookId
 * telefono
 * direccion
 
-Parámetros optativos:
----------------------
+### Parámetros optativos:
 
 * username
 * latitud
 * longitud
 * autoPublicar
 
-Devuelve
---------
+## Devuelve
 
-Estado: 201 Created
+* Estado: 201 CREATED
 * Usuario completo con Token en JSON 
 
-Ejemplo:  
+### Ejemplo:  
 ```JSON
 {
 	  "class": "server.Usuario",
@@ -45,24 +40,21 @@ Ejemplo:
 }
 ```
 
-Login FB
-========
+# Login FB
 
-Url: /api/usuario/login
+* Url: */api/usuario/login*
+* Method: **POST**
 
-Method: **POST**
-
-Parametros:
------------
+## Parámetros:
 
 * facebookId
 
-Devuelve
---------
-Estado: 200 Ok
+## Devuelve
+
+* Estado: 200 Ok
 * Usuario completo con token en JSON
 
-Ejemplo:
+### Ejemplo:
 ```JSON
 {
     "class": "server.Usuario",
@@ -85,9 +77,8 @@ Si el usuario esta inactivo devuelve el estado **401 UNAUTHORIZED**
 
 # Logout
 
-Url: /api/usuario/logout
-
-Method: **DELETE**
+* Url: */api/usuario/logout*
+* Method: **DELETE**
 
 ## Parametros
 
@@ -95,6 +86,6 @@ Method: **DELETE**
 
 ## Devuelve
 
-Estado: 200 OK
+* Estado: 200 OK
 
 Si el token no es correcto devuelve el estado **404 NOT FOUND**
