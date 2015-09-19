@@ -2,9 +2,100 @@
 Todas reciben como parametro el token, todas son llamadas con GET
 
 # Castrado
-## Url
-/api/castrado
-# Devuelve
+## Url /api/castrado
+## Devuelve
 ```JSON
-[{"class":"server.Castrado","id":1,"tipo":"Si"},{"class":"server.Castrado","id":2,"tipo":"No"},{"class":"server.Castrado","id":3,"tipo":"Desconocido"}]
+[
+  {
+    "class": "server.Castrado",
+    "id": 1,
+    "tipo": "Si"
+  },
+  {
+    "class": "server.Castrado",
+    "id": 2,
+    "tipo": "No"
+  },
+  {
+    "class": "server.Castrado",
+    "id": 3,
+    "tipo": "Desconocido"
+  }
+]
+```
+
+# Color
+## Url /api/color
+## Devuelve
+```JSON
+[
+  {
+    "class": "server.Color",
+    "id": 1,
+    "nombre": "Apricot"
+  },
+  {
+    "class": "server.Color",
+    "id": 2,
+    "nombre": "Atigrado"
+  },
+  {
+    "class": "server.Color",
+    "id": 3,
+    "nombre": "Beige"
+  },
+  {
+    "class": "server.Color",
+    "id": 4,
+    "nombre": "Blanco"
+  },
+  {
+    "class": "server.Color",
+    "id": 5,
+    "nombre": "Canela"
+  },
+  {
+    "class": "server.Color",
+    "id": 6,
+    "nombre": "Fuego"
+  },
+  {
+    "class": "server.Color",
+    "id": 7,
+    "nombre": "Gris"
+  },
+  {
+    "class": "server.Color",
+    "id": 8,
+    "nombre": "Marrón"
+  },
+  {
+    "class": "server.Color",
+    "id": 9,
+    "nombre": "Naranja"
+  },
+  {
+    "class": "server.Color",
+    "id": 10,
+    "nombre": "Negro"
+  }
+]
+```
+
+# Compatible Con
+## Url /api/compatibleCon
+## Devuelve
+```JSON
+[
+  {
+    "class": "server.CompatibleCon",
+    "id": 1,
+    "compatibleCon": "Niños"
+  },
+  {
+    "class": "server.CompatibleCon",
+    "id": 2,
+    "compatibleCon": "Otras Mascotas"
+  }
+]
 ```
