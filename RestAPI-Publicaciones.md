@@ -4,7 +4,7 @@
 
 # Publicar Mascota en Adopción
 
-* Uri: __/api/publicacion__
+* Uri: */api/publicacion*
 * Method: **POST**
 
 ## Parámetros
