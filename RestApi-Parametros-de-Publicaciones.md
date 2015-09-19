@@ -1,7 +1,7 @@
 # General
 **Todas reciben como parametro el token, todas son llamadas con GET**
 
-# Todos los Atributos en una sola llamada
+# Todos los Atributos
 ## Url /api/publicacion/atributos
 ## Devuelve
 ```JSON
