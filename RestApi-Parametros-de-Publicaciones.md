@@ -131,3 +131,31 @@ Todas reciben como parametro el token, todas son llamadas con GET
   }
 ]
 ```
+
+# Energia
+## Url /api/energia
+## Devuelve
+```JSON
+[
+  {
+    "class": "server.Energia",
+    "id": 1,
+    "tipo": "Muy enérgico"
+  },
+  {
+    "class": "server.Energia",
+    "id": 2,
+    "tipo": "Enérgico"
+  },
+  {
+    "class": "server.Energia",
+    "id": 3,
+    "tipo": "Adicto a la televisión"
+  },
+  {
+    "class": "server.Energia",
+    "id": 4,
+    "tipo": "No aplica"
+  }
+]
+```
