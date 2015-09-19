@@ -99,3 +99,35 @@ Todas reciben como parametro el token, todas son llamadas con GET
   }
 ]
 ```
+# Edad
+## Url /api/edad
+## Devuelve
+```JSON
+[
+  {
+    "class": "server.Edad",
+    "id": 1,
+    "nombre": "Cachorro (hasta 1 año)"
+  },
+  {
+    "class": "server.Edad",
+    "id": 2,
+    "nombre": "Adulto joven (de 2 a 4 años)"
+  },
+  {
+    "class": "server.Edad",
+    "id": 3,
+    "nombre": "Adulto (de 5 a 9 años)"
+  },
+  {
+    "class": "server.Edad",
+    "id": 4,
+    "nombre": "Viejitos (+ de 10 años)"
+  },
+  {
+    "class": "server.Edad",
+    "id": 5,
+    "nombre": "Desconocido"
+  }
+]
+```
