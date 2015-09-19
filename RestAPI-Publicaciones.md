@@ -21,7 +21,9 @@
 * tamanio
 * vacunasAlDIa
 * token
+
 ### Parámetros optativos
+
 * tipoPublicacion=1 (default)
 * nombreMascota=<string>
 * condiciones=<string>
@@ -30,3 +32,5 @@
 * videoLink=<string>
 * latitud=<double> (default 0)
 * longitud=<double> (default 0)
+
+## Devuelve
