@@ -159,3 +159,21 @@ Todas reciben como parametro el token, todas son llamadas con GET
   }
 ]
 ```
+
+# Especie
+## Url /api/especie
+## Devuelve
+```JSON
+[
+  {
+    "class": "server.Especie",
+    "id": 1,
+    "tipo": "Perro"
+  },
+  {
+    "class": "server.Especie",
+    "id": 2,
+    "tipo": "Gato"
+  }
+]
+```
