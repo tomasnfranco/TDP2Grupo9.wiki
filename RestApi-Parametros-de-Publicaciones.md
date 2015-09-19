@@ -1,5 +1,5 @@
 # General
-Todas reciben como parametro el token, todas son llamadas con GET
+**Todas reciben como parametro el token, todas son llamadas con GET**
 
 # Castrado
 ## Url /api/castrado
