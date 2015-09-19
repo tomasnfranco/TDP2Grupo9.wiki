@@ -256,6 +256,23 @@ Todas reciben como parametro el token, todas son llamadas con GET
 ## Url /api/tamanio
 ## Devuelve
 ```JSON
+[
+  {
+    "class": "server.Tamanio",
+    "id": 1,
+    "tipo": "Chico"
+  },
+  {
+    "class": "server.Tamanio",
+    "id": 2,
+    "tipo": "Mediano"
+  },
+  {
+    "class": "server.Tamanio",
+    "id": 3,
+    "tipo": "Grande"
+  }
+]
 ```
 
 # Vacunas al día
