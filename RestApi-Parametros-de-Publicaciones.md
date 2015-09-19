@@ -279,4 +279,21 @@ Todas reciben como parametro el token, todas son llamadas con GET
 ## Url /api/vacunasAlDia
 ## Devuelve
 ```JSON
+[
+  {
+    "class": "server.VacunasAlDia",
+    "id": 1,
+    "tipo": "Si"
+  },
+  {
+    "class": "server.VacunasAlDia",
+    "id": 2,
+    "tipo": "No"
+  },
+  {
+    "class": "server.VacunasAlDia",
+    "id": 3,
+    "tipo": "Desconocido"
+  }
+]
 ```
