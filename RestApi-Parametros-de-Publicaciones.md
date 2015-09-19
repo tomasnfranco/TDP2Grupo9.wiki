@@ -205,6 +205,28 @@ Todas reciben como parametro el token, todas son llamadas con GET
 ## Url /api/proteccion
 ## Devuelve
 ```JSON
+[
+  {
+    "class": "server.Proteccion",
+    "id": 1,
+    "tipo": "Guardián"
+  },
+  {
+    "class": "server.Proteccion",
+    "id": 2,
+    "tipo": "Algo protector"
+  },
+  {
+    "class": "server.Proteccion",
+    "id": 3,
+    "tipo": "Poco o nada protector"
+  },
+  {
+    "class": "server.Proteccion",
+    "id": 4,
+    "tipo": "No aplica"
+  }
+]
 ```
 
 # Sexo
