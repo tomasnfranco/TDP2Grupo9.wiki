@@ -233,6 +233,23 @@ Todas reciben como parametro el token, todas son llamadas con GET
 ## Url /api/sexo
 ## Devuelve
 ```JSON
+[
+  {
+    "class": "server.Sexo",
+    "id": 1,
+    "tipo": "Macho"
+  },
+  {
+    "class": "server.Sexo",
+    "id": 2,
+    "tipo": "Hembra"
+  },
+  {
+    "class": "server.Sexo",
+    "id": 3,
+    "tipo": "Desconocido"
+  }
+]
 ```
 
 # Tamaño
