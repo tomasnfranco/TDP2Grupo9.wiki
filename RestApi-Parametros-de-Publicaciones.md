@@ -177,3 +177,50 @@ Todas reciben como parametro el token, todas son llamadas con GET
   }
 ]
 ```
+
+# Papeles al día
+## Url /api/papelesAlDia
+## Devuelve
+```JSON
+[
+  {
+    "class": "server.PapelesAlDia",
+    "id": 1,
+    "tipo": "Si"
+  },
+  {
+    "class": "server.PapelesAlDia",
+    "id": 2,
+    "tipo": "No"
+  },
+  {
+    "class": "server.PapelesAlDia",
+    "id": 3,
+    "tipo": "No Aplica"
+  }
+]
+```
+
+# Protección
+## Url /api/proteccion
+## Devuelve
+```JSON
+```
+
+# Sexo
+## Url /api/sexo
+## Devuelve
+```JSON
+```
+
+# Tamaño
+## Url /api/tamanio
+## Devuelve
+```JSON
+```
+
+# Vacunas al día
+## Url /api/vacunasAlDia
+## Devuelve
+```JSON
+```
