@@ -137,7 +137,7 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON 
+* Publicaciones reducida en JSON (id, publicador (nombre de usuario), distancia (en km < 10km), foto (en base64 si tiene trae la primera de la publicacion sino vacio), necesita transito, nombre de la mascota y si requiere cuidados especiales)
 
 ### Ejemplo:  
 ```JSON
