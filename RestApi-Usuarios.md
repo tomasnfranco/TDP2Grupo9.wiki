@@ -15,6 +15,7 @@
 * latitud = \<int\> (0)
 * longitud = \<int\> (0)
 * autoPublicar = \<boolean\> (false)
+* ofreceTransito = \<boolean\> (false)
 
 ## Devuelve
 
@@ -28,6 +29,7 @@
 	  "id": 3,
 	  "activo": true,
 	  "autoPublicar": false,
+          "ofreceTransito": false,
 	  "direccion": "paseo colon 850",
 	  "email": null,
 	  "facebookId": 44654654564654,
@@ -61,6 +63,7 @@
     "id": 1,
     "activo": true,
     "autoPublicar": false,
+    "ofreceTransito": false,
     "direccion": "Paseo Colon 850",
     "email": null,
     "facebookId": 1156897635,
