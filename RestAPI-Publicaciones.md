@@ -104,3 +104,61 @@
   "videoLink": " "
 }
 ```
+
+# Búsqueda de Mascotas en Adopción
+
+* Uri: */api/publicacion/buscar*
+* Method: **GET**
+
+## Parámetros
+
+* token=\<string\>
+
+### Parámetros optativos
+
+* tipoPublicacion=\<int\> (default 1)
+* color=\<int\> (id)
+* castrado=\<int\> (id)
+* especie=\<int\> (id)
+* compatibleCon=\<int\> (id)
+* edad=\<int\> (id)
+* energia=\<int\> (id)
+* papelesAlDia=\<int\> (id)
+* proteccion=\<int\> (id)
+* sexo=\<int\> (id)
+* tamanio=\<int\> (id)
+* vacunasAlDIa=\<int\> (id)
+* latitud=\<double\> (default 0)
+* longitud=\<double\> (default 0)
+* max=\<int\> (si no se manda trae todos)
+* offset=\<int\> (trae a partir del registro que se pasa, default 0)
+
+
+## Devuelve
+
+* Estado: 200 OK
+* Publicaciones reducida en JSON 
+
+### Ejemplo:  
+```JSON
+[
+  {
+    "id": 2,
+    "publicador": "email",
+    "distancia": 4.407217142675198,
+    "foto": "",
+    "necesitaTransito": false,
+    "nombreMascota": "otto",
+    "requiereCuidadosEspeciales": false
+  },
+  {
+    "id": 3,
+    "publicador": "email",
+    "distancia": 6.966447993744197,
+    "foto": "",
+    "necesitaTransito": false,
+    "nombreMascota": "panchita tiene pelos largos blancos y sucios por estar en el patio",
+    "requiereCuidadosEspeciales": false
+  }
+]
+```
