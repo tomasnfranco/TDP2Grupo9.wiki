@@ -116,6 +116,7 @@
 
 ### Parámetros optativos
 
+#### Filtros
 * tipoPublicacion=\<int\> (default 1)
 * color=\<int\> (id)
 * castrado=\<int\> (id)
@@ -128,6 +129,7 @@
 * sexo=\<int\> (id)
 * tamanio=\<int\> (id)
 * vacunasAlDIa=\<int\> (id)
+#### Configuración de la busqueda
 * latitud=\<double\> (default 0)
 * longitud=\<double\> (default 0)
 * max=\<int\> (si no se manda trae todos)
