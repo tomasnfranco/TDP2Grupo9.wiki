@@ -9,29 +9,29 @@
 
 ## Parámetros
 
-* color=<int> (id)
-* castrado=<int> (id)
-* especie=<int> (id)
-* compatibleCon=<int> (id)
-* edad=<int> (id)
-* energia=<int> (id)
-* papelesAlDia=<int> (id)
-* proteccion=<int> (id)
-* sexo=<int> (id)
-* tamanio=<int> (id)
-* vacunasAlDIa=<int> (id)
-* token=<string>
+* color=\<int\> (id)
+* castrado=\<int\> (id)
+* especie=\<int\> (id)
+* compatibleCon=\<int\> (id)
+* edad=\<int\> (id)
+* energia=\<int\> (id)
+* papelesAlDia=\<int\> (id)
+* proteccion=\<int\> (id)
+* sexo=\<int\> (id)
+* tamanio=\<int\> (id)
+* vacunasAlDIa=\<int\> (id)
+* token=\<string\>
 
 ### Parámetros optativos
 
-* tipoPublicacion=<int> (default 1)
-* nombreMascota=<string>
-* condiciones=<string>
-* requiereCuidadosEspeciales=<boolean> (default false)
-* necesitaTransito=<boolean> (default false)
-* videoLink=<string>
-* latitud=<double> (default 0)
-* longitud=<double> (default 0)
+* tipoPublicacion=\<int\> (default 1)
+* nombreMascota=\<string\>
+* condiciones=\<string\>
+* requiereCuidadosEspeciales=\<boolean\> (default false)
+* necesitaTransito=\<boolean\> (default false)
+* videoLink=\<string\>
+* latitud=\<double\> (default 0)
+* longitud=\<double\> (default 0)
 
 ## Devuelve
 
