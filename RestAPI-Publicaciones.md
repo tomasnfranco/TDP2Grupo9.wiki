@@ -167,3 +167,72 @@
   }
 ]
 ```
+
+# Mis Publicaciones
+
+* Uri: */api/publicacion/misPublicaciones*
+* Method: **GET**
+
+## Parámetros
+
+* token=\<string\>
+
+### Parámetros optativos
+
+#### Configuración de la busqueda
+
+* max=\<int\> (si no se manda trae todos)
+* offset=\<int\> (trae a partir del registro que se pasa, default 0)
+
+
+## Devuelve
+
+* Estado: 200 OK
+* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicacion sino vacio),  nombre de la mascota y fecha de la publicacion)
+
+### Ejemplo:  
+```JSON
+[
+  {
+    "id": 2,
+    "foto": "",
+    "nombreMascota": "otto",
+    "fecha": "2015-10-01T19:18:50Z",
+
+  }
+]
+```
+
+# Mis Adopciones
+
+* Uri: */api/publicacion/misAdopciones*
+* Method: **GET**
+
+## Parámetros
+
+* token=\<string\>
+
+### Parámetros optativos
+
+#### Configuración de la busqueda
+
+* max=\<int\> (si no se manda trae todos)
+* offset=\<int\> (trae a partir del registro que se pasa, default 0)
+
+
+## Devuelve
+
+* Estado: 200 OK
+* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicacion sino vacio),  nombre de la mascota y el nombre del publicador)
+
+### Ejemplo:  
+```JSON
+[
+  {
+    "id": 4,
+    "publicador": "diegomeller",
+    "foto": "",
+    "nombreMascota": "asd"
+  }
+]
+```
