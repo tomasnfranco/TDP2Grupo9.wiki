@@ -130,7 +130,7 @@
 * sexo=\<int\> (id)
 * tamanio=\<int\> (id)
 * vacunasAlDIa=\<int\> (id)
-* distancia=\<double\> (mínima distancia a traer)
+* distancia=\<double\> (mínima distancia a traer, default 10)
 
 #### Configuración de la busqueda
 
@@ -144,7 +144,7 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id, publicador (nombre de usuario), distancia (en km < 10km), foto (en base64 si tiene trae la primera de la publicacion sino vacio), necesita transito, nombre de la mascota y si requiere cuidados especiales)
+* Publicaciones reducida en JSON (id, publicador (nombre de usuario), distancia (en km), foto (en base64 si tiene trae la primera de la publicación sino vacío), necesita transito, nombre de la mascota, si requiere cuidados especiales, las condiciones de adopción y la fecha de publicación)
 
 ### Ejemplo:  
 ```JSON
@@ -196,7 +196,7 @@
 
 ### Parámetros optativos
 
-#### Configuración de la busqueda
+#### Configuración de la búsqueda
 
 * max=\<int\> (si no se manda trae todos)
 * offset=\<int\> (trae a partir del registro que se pasa, default 0)
@@ -205,7 +205,7 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicacion sino vacio),  nombre de la mascota y fecha de la publicacion)
+* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicación sino vacío),  nombre de la mascota y fecha de la publicación)
 
 ### Ejemplo:  
 ```JSON
@@ -240,7 +240,7 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicacion sino vacio),  nombre de la mascota y el nombre del publicador)
+* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicación sino vacío),  nombre de la mascota y el nombre del publicador)
 
 ### Ejemplo:  
 ```JSON
