@@ -130,6 +130,7 @@
 * sexo=\<int\> (id)
 * tamanio=\<int\> (id)
 * vacunasAlDIa=\<int\> (id)
+* distancia=\<double\> (mínima distancia a traer)
 
 #### Configuración de la busqueda
 
@@ -137,6 +138,7 @@
 * longitud=\<double\> (default 0)
 * max=\<int\> (si no se manda trae todos)
 * offset=\<int\> (trae a partir del registro que se pasa, default 0)
+* orden=\<string\> (vacio o "distancia" ordena por distancia ascendente, "fechaAsc" ordena por fecha ascendente, "fechaDesc" ordena por fecha descendente)
 
 
 ## Devuelve
@@ -154,7 +156,9 @@
     "foto": "",
     "necesitaTransito": false,
     "nombreMascota": "otto",
-    "requiereCuidadosEspeciales": false
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-03T19:25:56Z"
   },
   {
     "id": 3,
@@ -163,7 +167,20 @@
     "foto": "",
     "necesitaTransito": false,
     "nombreMascota": "panchita tiene pelos largos blancos y sucios por estar en el patio",
-    "requiereCuidadosEspeciales": false
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-02T19:25:56Z"
+  },
+  {
+    "id": 1,
+    "publicador": "email",
+    "distancia": 10.82365210130203,
+    "foto": "",
+    "necesitaTransito": false,
+    "nombreMascota": "bobby",
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-04T19:25:55Z"
   }
 ]
 ```
