@@ -127,6 +127,7 @@
 * energia=\<int\> (id)
 * papelesAlDia=\<int\> (id)
 * proteccion=\<int\> (id)
+* raza=\<int\> (id)
 * sexo=\<int\> (id)
 * tamanio=\<int\> (id)
 * vacunasAlDIa=\<int\> (id)
