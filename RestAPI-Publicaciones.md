@@ -10,20 +10,20 @@
 ## Parámetros
 
 * color=\<int\> (id)
-* castrado=\<int\> (id)
 * especie=\<int\> (id)
-* compatibleCon=\<int\> (id)
 * edad=\<int\> (id)
-* energia=\<int\> (id)
-* papelesAlDia=\<int\> (id)
-* proteccion=\<int\> (id)
 * sexo=\<int\> (id)
 * tamanio=\<int\> (id)
-* vacunasAlDIa=\<int\> (id)
 * token=\<string\>
 
 ### Parámetros optativos
 
+* castrado=\<int\> (id)
+* compatibleCon=\<int\> (id)
+* energia=\<int\> (id)
+* papelesAlDia=\<int\> (id)
+* proteccion=\<int\> (id)
+* vacunasAlDia=\<int\> (id)
 * tipoPublicacion=\<int\> (default 1)
 * nombreMascota=\<string\>
 * condiciones=\<string\>
