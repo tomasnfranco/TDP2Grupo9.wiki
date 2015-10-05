@@ -262,7 +262,7 @@
 ## Parámetros
 
 * token=\<string\>
-* publicacion=\<int\> (id de la publicacion)
+* publicacion=\<int\> (id de la publicación)
 
 ## Devuelve
 
@@ -270,6 +270,28 @@
 
 ### Estados Incorrectos
 
-* Estado **405 Method Not Allowed** Si el usuario ya quiso adoptar esta mascota
 * Estado **403 Forbidden** Si el token no se corresponde con el usuario que publico esta adopción
-* Estado **404 Not Found** Si el id de publicacion no existe en la base de datos
+* Estado **404 Not Found** Si el id de la publicación no existe en la base de datos
+* Estado **405 Method Not Allowed** Si el usuario ya quiso adoptar esta mascota
+
+# Concretar Adopcion
+
+* Uri: */api/publicacion/concretarAdopcion*
+* Method: **POST**
+
+## Parámetros
+
+* token=\<string\>
+* publicacion=\<int\> (id de la publicación)
+* quiereAdoptar=\<int\> (id del usuario al que se le va a dar la adopción)
+
+## Devuelve
+
+* Estado: 200 OK Si salio todo bien
+
+### Estados Incorrectos
+
+* Estado **400 Bad Request** Si no se envió el usuario que quiere adoptar (el id)
+* Estado **401 Unauthorized** Si el token no corresponde al usuario que realizo la publicación
+* Estado **403 Forbidden** Si el quiereAdoptar nunca pidió adoptar esta publicación
+* Estado **404 Not Found** Si el id de la publicación no existe en la base de datos
