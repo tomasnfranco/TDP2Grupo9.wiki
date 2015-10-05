@@ -268,7 +268,7 @@
 
 * Estado: 200 OK Si salio todo bien
 
-## Estados Incorrectos
+### Estados Incorrectos
 
 * Estado **405 Method Not Allowed** Si el usuario ya quiso adoptar esta mascota
 * Estado **403 Forbidden** Si el token no se corresponde con el usuario que publico esta adopción
