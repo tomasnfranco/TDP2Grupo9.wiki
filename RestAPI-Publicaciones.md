@@ -18,12 +18,12 @@
 
 ### Parámetros optativos
 
-* castrado=\<int\> (id)
-* compatibleCon=\<int\> (id)
-* energia=\<int\> (id)
-* papelesAlDia=\<int\> (id)
-* proteccion=\<int\> (id)
-* vacunasAlDia=\<int\> (id)
+* castrado=\<int\> (id) (obtiene el default id:3, tipo:'Desconocido')
+* compatibleCon=\<int\> (id) (obtiene el default id:3, compatibleCon:'No Aplica')
+* energia=\<int\> (id) (obtiene el default id:4, tipo:'No Aplica')
+* papelesAlDia=\<int\> (id) (obtiene el default id:3, tipo:'No Aplica')
+* proteccion=\<int\> (id) (obtiene el default id:4, tipo:'No Aplica')
+* vacunasAlDia=\<int\> (id) (obtiene el default id:3, tipo:'Desconocido')
 * tipoPublicacion=\<int\> (default 1)
 * nombreMascota=\<string\>
 * condiciones=\<string\>
