@@ -1,4 +1,4 @@
-# Crear "Pregunta" en una publicación
+# Preguntar en una publicación
 
 * Uri: */api/mensaje*
 * Method: **POST**
