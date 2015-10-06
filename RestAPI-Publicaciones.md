@@ -30,8 +30,8 @@
 * requiereCuidadosEspeciales=\<boolean\> (default false)
 * necesitaTransito=\<boolean\> (default false)
 * videoLink=\<string\>
-* latitud=\<double\> (default 0)
-* longitud=\<double\> (default 0)
+* latitud=\<double\> (default latitud del usuario que genera la publicación)
+* longitud=\<double\> (default longitud del usuario que genera la publicación)
 
 ## Devuelve
 
