@@ -221,22 +221,14 @@
 ]
 ```
 
-# Mis Adopciones
+# Mis Postulaciones
 
-* Uri: */api/publicacion/misAdopciones*
+* Uri: */api/publicacion/misPostulaciones*
 * Method: **GET**
 
 ## Parámetros
 
 * token=\<string\>
-
-### Parámetros optativos
-
-#### Configuración de la busqueda
-
-* max=\<int\> (si no se manda trae todos)
-* offset=\<int\> (trae a partir del registro que se pasa, default 0)
-
 
 ## Devuelve
 
