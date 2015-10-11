@@ -176,7 +176,7 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Listado de Alertas completo en JSON (VER SI SE NECESITAN MENOS DATOS)
+* Listado de Alertas completo en JSON **(VER SI SE NECESITAN MENOS DATOS)**
 
 ### Ejemplo:  
 ```JSON
@@ -247,49 +247,6 @@
     "latitud": 0.0,
     "longitud": 0.0,
     "nombre": "Alerta3",
-    "papelesAlDia": null,
-    "proteccion": null,
-    "raza": {
-      "class": "server.Raza",
-      "id": 1
-    },
-    "sexo": {
-      "class": "server.Sexo",
-      "id": 1
-    },
-    "tamanio": {
-      "class": "server.Tamanio",
-      "id": 1
-    },
-    "usuario": {
-      "class": "server.Usuario",
-      "id": 1
-    },
-    "vacunasAlDia": null
-  },
-  {
-    "class": "server.Alerta",
-    "id": 4,
-    "castrado": null,
-    "color": {
-      "class": "server.Color",
-      "id": 1
-    },
-    "compatibleCon": null,
-    "distancia": 0.0,
-    "edad": {
-      "class": "server.Edad",
-      "id": 1
-    },
-    "energia": null,
-    "especie": {
-      "class": "server.Especie",
-      "id": 1
-    },
-    "fechaCreacion": "2015-10-11T15:41:32Z",
-    "latitud": 0.0,
-    "longitud": 0.0,
-    "nombre": "Alerta4",
     "papelesAlDia": null,
     "proteccion": null,
     "raza": {
