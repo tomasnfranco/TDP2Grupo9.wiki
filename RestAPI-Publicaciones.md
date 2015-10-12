@@ -41,67 +41,65 @@
 ### Ejemplo:  
 ```JSON
 {
-  "class": "server.Publicacion",
   "id": 1,
   "activa": true,
   "castrado": {
-    "class": "server.Castrado",
     "id": 1
   },
   "color": {
-    "class": "server.Color",
     "id": 1
   },
   "compatibleCon": {
-    "class": "server.CompatibleCon",
     "id": 1
   },
+  "concretado": null,
   "condiciones": " ",
   "edad": {
-    "class": "server.Edad",
     "id": 1
   },
   "energia": {
-    "class": "server.Energia",
-    "id": 2
+    "id": 1
   },
   "especie": {
-    "class": "server.Especie",
-    "id": 1
+    "id": 2
   },
-  "fechaPublicacion": "2015-09-19T19:29:05Z",
-  "fotos": null,
-  "latitud": 0.0,
-  "longitud": 0.0,
+  "fechaPublicacion": "2015-10-12T15:44:51Z",
+  "fotos": [],
+  "latitud": -58.367289,
+  "longitud": -34.6454526,
   "necesitaTransito": false,
-  "nombreMascota": " ",
+  "nombreMascota": "bobby",
   "papelesAlDia": {
-    "class": "server.PapelesAlDia",
-    "id": 3
-  },
-  "proteccion": {
-    "class": "server.Proteccion",
     "id": 1
   },
-  "publicador": {
-    "class": "server.Usuario",
+  "preguntas": [],
+  "proteccion": {
+    "id": 2
+  },
+  "publicador": "{id:2,nombre:'email'}",
+  "quierenAdoptar": [
+    {
+      "id": 1
+    }
+  ],
+  "raza": {
     "id": 1
   },
   "requiereCuidadosEspeciales": false,
   "sexo": {
-    "class": "server.Sexo",
     "id": 1
   },
   "tamanio": {
-    "class": "server.Tamanio",
     "id": 1
   },
   "tipoPublicacion": 1,
   "vacunasAlDia": {
-    "class": "server.VacunasAlDia",
     "id": 1
   },
-  "videoLink": " "
+  "videoLink": " ",
+  "distancia": 0.0,
+  "publicadorNombre": "email",
+  "publicadorId": 2
 }
 ```
 
@@ -202,21 +200,46 @@
 * max=\<int\> (si no se manda trae todos)
 * offset=\<int\> (trae a partir del registro que se pasa, default 0)
 
-
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicación sino vacío),  nombre de la mascota y fecha de la publicación)
+* Publicaciones reducida en JSON (id,publicador (nombre),distancia, foto (en base64 si tiene trae la primera de la publicación sino vacío),necesitaTransito, nombre de la mascota, requiereCuidadosEspeciales, condiciones y fecha de la publicación)
 
 ### Ejemplo:  
 ```JSON
 [
   {
-    "id": 2,
+    "id": 1,
+    "publicador": "email",
+    "distancia": 10.82365210130203,
     "foto": "",
+    "necesitaTransito": false,
+    "nombreMascota": "bobby",
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-12T15:44:51Z"
+  },
+  {
+    "id": 2,
+    "publicador": "email",
+    "distancia": 4.407217142675198,
+    "foto": "",
+    "necesitaTransito": false,
     "nombreMascota": "otto",
-    "fecha": "2015-10-01T19:18:50Z",
-
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-11T15:44:51Z"
+  },
+  {
+    "id": 3,
+    "publicador": "email",
+    "distancia": 6.966447993744197,
+    "foto": "",
+    "necesitaTransito": false,
+    "nombreMascota": "panchita tiene pelos largos blancos y sucios por estar en el patio",
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-10T15:44:51Z"
   }
 ]
 ```
@@ -233,16 +256,21 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id, foto (en base64 si tiene trae la primera de la publicación sino vacío),  nombre de la mascota y el nombre del publicador)
+* Publicaciones reducida en JSON (id,publicador (nombre),distancia, foto (en base64 si tiene trae la primera de la publicación sino vacío),necesitaTransito, nombre de la mascota, requiereCuidadosEspeciales, condiciones y fecha de la publicación)
 
 ### Ejemplo:  
 ```JSON
 [
   {
-    "id": 4,
-    "publicador": "diegomeller",
+    "id": 1,
+    "publicador": "email",
+    "distancia": 10.82365210130203,
     "foto": "",
-    "nombreMascota": "asd"
+    "necesitaTransito": false,
+    "nombreMascota": "bobby",
+    "requiereCuidadosEspeciales": false,
+    "condiciones": "",
+    "fecha": "2015-10-12T15:44:51Z"
   }
 ]
 ```
