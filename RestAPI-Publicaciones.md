@@ -150,36 +150,45 @@
 [
   {
     "id": 2,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 4.407217142675198,
     "foto": "",
     "necesitaTransito": false,
     "nombreMascota": "otto",
     "requiereCuidadosEspeciales": false,
     "condiciones": "",
-    "fecha": "2015-10-03T19:25:56Z"
+    "fecha": "2015-10-11T15:44:51Z"
   },
   {
     "id": 3,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 6.966447993744197,
     "foto": "",
     "necesitaTransito": false,
     "nombreMascota": "panchita tiene pelos largos blancos y sucios por estar en el patio",
     "requiereCuidadosEspeciales": false,
     "condiciones": "",
-    "fecha": "2015-10-02T19:25:56Z"
+    "fecha": "2015-10-10T15:44:51Z"
   },
   {
     "id": 1,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 10.82365210130203,
     "foto": "",
     "necesitaTransito": false,
     "nombreMascota": "bobby",
     "requiereCuidadosEspeciales": false,
     "condiciones": "",
-    "fecha": "2015-10-04T19:25:55Z"
+    "fecha": "2015-10-12T15:44:51Z"
   }
 ]
 ```
@@ -203,14 +212,17 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id,publicador (nombre),distancia, foto (en base64 si tiene trae la primera de la publicación sino vacío),necesitaTransito, nombre de la mascota, requiereCuidadosEspeciales, condiciones y fecha de la publicación)
+* Publicaciones reducida en JSON (id,publicador (nombre y id),distancia, foto (en base64 si tiene trae la primera de la publicación sino vacío),necesitaTransito, nombre de la mascota, requiereCuidadosEspeciales, condiciones y fecha de la publicación)
 
 ### Ejemplo:  
 ```JSON
 [
   {
     "id": 1,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 10.82365210130203,
     "foto": "",
     "necesitaTransito": false,
@@ -221,7 +233,10 @@
   },
   {
     "id": 2,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 4.407217142675198,
     "foto": "",
     "necesitaTransito": false,
@@ -232,7 +247,10 @@
   },
   {
     "id": 3,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 6.966447993744197,
     "foto": "",
     "necesitaTransito": false,
@@ -256,14 +274,17 @@
 ## Devuelve
 
 * Estado: 200 OK
-* Publicaciones reducida en JSON (id,publicador (nombre),distancia, foto (en base64 si tiene trae la primera de la publicación sino vacío),necesitaTransito, nombre de la mascota, requiereCuidadosEspeciales, condiciones y fecha de la publicación)
+* Publicaciones reducida en JSON (id,publicador (nombre y id),distancia, foto (en base64 si tiene trae la primera de la publicación sino vacío),necesitaTransito, nombre de la mascota, requiereCuidadosEspeciales, condiciones y fecha de la publicación)
 
 ### Ejemplo:  
 ```JSON
 [
   {
     "id": 1,
-    "publicador": "email",
+    "publicador": {
+      "nombre": "email",
+      "id": 2
+    },
     "distancia": 10.82365210130203,
     "foto": "",
     "necesitaTransito": false,
