@@ -262,7 +262,7 @@
 * requiereCuidadosEspeciales=\<boolean\> (default false)
 * necesitaTransito=\<boolean\> (default false)
 
-** Si la alerta tenia algún parámetro optativo como __COLOR__ y este se quito se deberá mandar null, en caso de que nunca haya estado seleccionado se puede no mandar**
+**Si la alerta tenia algún parámetro optativo como *COLOR* y este se quito se deberá mandar null, en caso de que nunca haya estado seleccionado se puede no mandar**
 
 ## Devuelve
 
