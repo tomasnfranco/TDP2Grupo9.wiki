@@ -25,6 +25,8 @@
 * longitud=\<double\> (default longitud del usuario que genera la publicación)
 * distancia=\<double\> (default 0)
 * tipoPublicacion=\<int\> (default 1)
+* requiereCuidadosEspeciales=\<boolean\> (default false)
+* necesitaTransito=\<boolean\> (default false)
 
 ## Devuelve
 
@@ -37,10 +39,7 @@
   "class": "server.Alerta",
   "id": 2,
   "castrado": null,
-  "color": {
-    "class": "server.Color",
-    "id": 12
-  },
+  "color": null,
   "compatibleCon": null,
   "distancia": 0.0,
   "edad": null,
@@ -49,13 +48,15 @@
     "class": "server.Especie",
     "id": 1
   },
-  "fechaCreacion": "2015-10-22T01:54:24Z",
+  "fechaCreacion": "2015-10-22T02:05:06Z",
   "latitud": -58.4621224,
   "longitud": -34.6035515,
+  "necesitaTransito": false,
   "nombre": "Alerta2",
   "papelesAlDia": null,
   "proteccion": null,
   "raza": null,
+  "requiereCuidadosEspeciales": false,
   "sexo": null,
   "tamanio": null,
   "tipoPublicacion": 1,
@@ -86,7 +87,10 @@
   "class": "server.Alerta",
   "id": 1,
   "castrado": null,
-  "color": null,
+  "color": {
+    "class": "server.Color",
+    "id": 12
+  },
   "compatibleCon": null,
   "distancia": 0.0,
   "edad": null,
@@ -95,13 +99,15 @@
     "class": "server.Especie",
     "id": 1
   },
-  "fechaCreacion": "2015-10-22T01:54:05Z",
+  "fechaCreacion": "2015-10-22T02:05:01Z",
   "latitud": -58.4621224,
   "longitud": -34.6035515,
+  "necesitaTransito": false,
   "nombre": "Alerta1",
   "papelesAlDia": null,
   "proteccion": null,
   "raza": null,
+  "requiereCuidadosEspeciales": false,
   "sexo": null,
   "tamanio": null,
   "tipoPublicacion": 1,
@@ -161,7 +167,10 @@
     "class": "server.Alerta",
     "id": 1,
     "castrado": null,
-    "color": null,
+    "color": {
+      "class": "server.Color",
+      "id": 12
+    },
     "compatibleCon": null,
     "distancia": 0.0,
     "edad": null,
@@ -170,13 +179,15 @@
       "class": "server.Especie",
       "id": 1
     },
-    "fechaCreacion": "2015-10-22T01:54:05Z",
+    "fechaCreacion": "2015-10-22T02:05:01Z",
     "latitud": -58.4621224,
     "longitud": -34.6035515,
+    "necesitaTransito": false,
     "nombre": "Alerta1",
     "papelesAlDia": null,
     "proteccion": null,
     "raza": null,
+    "requiereCuidadosEspeciales": false,
     "sexo": null,
     "tamanio": null,
     "tipoPublicacion": 1,
@@ -190,10 +201,7 @@
     "class": "server.Alerta",
     "id": 2,
     "castrado": null,
-    "color": {
-      "class": "server.Color",
-      "id": 12
-    },
+    "color": null,
     "compatibleCon": null,
     "distancia": 0.0,
     "edad": null,
@@ -202,13 +210,15 @@
       "class": "server.Especie",
       "id": 1
     },
-    "fechaCreacion": "2015-10-22T01:54:24Z",
+    "fechaCreacion": "2015-10-22T02:05:06Z",
     "latitud": -58.4621224,
     "longitud": -34.6035515,
+    "necesitaTransito": false,
     "nombre": "Alerta2",
     "papelesAlDia": null,
     "proteccion": null,
     "raza": null,
+    "requiereCuidadosEspeciales": false,
     "sexo": null,
     "tamanio": null,
     "tipoPublicacion": 1,
