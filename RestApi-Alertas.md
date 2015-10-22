@@ -230,3 +230,76 @@
   }
 ]
 ```
+
+# Actualizar una Alerta
+
+* Uri: */api/alerta/update*
+* Method: **POST**
+
+## Parámetros
+
+* alerta=\<int\> (id)
+* token=\<string\>
+
+### Parámetros optativos
+
+* especie=\<int\> (id)
+* color=\<int\> (id o null)
+* edad=\<int\> (id o null)
+* sexo=\<int\> (id o null)
+* tamanio=\<int\> (id o null)
+* castrado=\<int\> (id o null)
+* compatibleCon=\<int\> (id o null) 
+* energia=\<int\> (id o null) 
+* papelesAlDia=\<int\> (id o null) 
+* proteccion=\<int\> (id o null) 
+* vacunasAlDia=\<int\> (id o null) 
+* nombre=\<string\> (default Alerta\<id\>)
+* latitud=\<double\> (default latitud del usuario que genera la publicación)
+* longitud=\<double\> (default longitud del usuario que genera la publicación)
+* distancia=\<double\> (default 0)
+* tipoPublicacion=\<int\> (default 1)
+* requiereCuidadosEspeciales=\<boolean\> (default false)
+* necesitaTransito=\<boolean\> (default false)
+
+** Si la alerta tenia algún parámetro optativo como __COLOR__ y este se quito se deberá mandar null, en caso de que nunca haya estado seleccionado se puede no mandar**
+
+## Devuelve
+
+* Estado: 200 OK
+* Alerta completa en JSON 
+
+### Ejemplo:  
+```JSON
+{
+  "class": "server.Alerta",
+  "id": 2,
+  "castrado": null,
+  "color": null,
+  "compatibleCon": null,
+  "distancia": 0.0,
+  "edad": null,
+  "energia": null,
+  "especie": {
+    "class": "server.Especie",
+    "id": 2
+  },
+  "fechaCreacion": "2015-10-22T02:05:06Z",
+  "latitud": -58.4621224,
+  "longitud": -34.6035515,
+  "necesitaTransito": false,
+  "nombre": "Alerta2",
+  "papelesAlDia": null,
+  "proteccion": null,
+  "raza": null,
+  "requiereCuidadosEspeciales": false,
+  "sexo": null,
+  "tamanio": null,
+  "tipoPublicacion": 1,
+  "usuario": {
+    "class": "server.Usuario",
+    "id": 1
+  },
+  "vacunasAlDia": null
+}
+```
