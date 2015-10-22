@@ -5,25 +5,26 @@
 
 ## Parámetros
 
-* color=\<int\> (id)
 * especie=\<int\> (id)
-* edad=\<int\> (id)
-* sexo=\<int\> (id)
-* tamanio=\<int\> (id)
 * token=\<string\>
 
 ### Parámetros optativos
 
-* castrado=\<int\> (id) (obtiene el default id:3, tipo:'Desconocido')
-* compatibleCon=\<int\> (id) (obtiene el default id:3, compatibleCon:'No Aplica')
-* energia=\<int\> (id) (obtiene el default id:4, tipo:'No Aplica')
-* papelesAlDia=\<int\> (id) (obtiene el default id:3, tipo:'No Aplica')
-* proteccion=\<int\> (id) (obtiene el default id:4, tipo:'No Aplica')
-* vacunasAlDia=\<int\> (id) (obtiene el default id:3, tipo:'Desconocido')
+* color=\<int\> (id)
+* edad=\<int\> (id)
+* sexo=\<int\> (id)
+* tamanio=\<int\> (id)
+* castrado=\<int\> (id)
+* compatibleCon=\<int\> (id) 
+* energia=\<int\> (id) 
+* papelesAlDia=\<int\> (id) 
+* proteccion=\<int\> (id) 
+* vacunasAlDia=\<int\> (id) 
 * nombre=\<string\> (default Alerta\<id\>)
 * latitud=\<double\> (default latitud del usuario que genera la publicación)
 * longitud=\<double\> (default longitud del usuario que genera la publicación)
 * distancia=\<double\> (default 0)
+* tipoPublicacion=\<int\> (default 1)
 
 ## Devuelve
 
@@ -34,41 +35,30 @@
 ```JSON
 {
   "class": "server.Alerta",
-  "id": 1,
+  "id": 2,
   "castrado": null,
   "color": {
     "class": "server.Color",
-    "id": 1
+    "id": 12
   },
   "compatibleCon": null,
   "distancia": 0.0,
-  "edad": {
-    "class": "server.Edad",
-    "id": 1
-  },
+  "edad": null,
   "energia": null,
   "especie": {
     "class": "server.Especie",
     "id": 1
   },
-  "fechaCreacion": "2015-10-11T15:27:56Z",
-  "latitud": 0.0,
-  "longitud": 0.0,
-  "nombre": "Alerta1",
+  "fechaCreacion": "2015-10-22T01:54:24Z",
+  "latitud": -58.4621224,
+  "longitud": -34.6035515,
+  "nombre": "Alerta2",
   "papelesAlDia": null,
   "proteccion": null,
-  "raza": {
-    "class": "server.Raza",
-    "id": 1
-  },
-  "sexo": {
-    "class": "server.Sexo",
-    "id": 1
-  },
-  "tamanio": {
-    "class": "server.Tamanio",
-    "id": 1
-  },
+  "raza": null,
+  "sexo": null,
+  "tamanio": null,
+  "tipoPublicacion": 1,
   "usuario": {
     "class": "server.Usuario",
     "id": 1
@@ -96,39 +86,25 @@
   "class": "server.Alerta",
   "id": 1,
   "castrado": null,
-  "color": {
-    "class": "server.Color",
-    "id": 1
-  },
+  "color": null,
   "compatibleCon": null,
   "distancia": 0.0,
-  "edad": {
-    "class": "server.Edad",
-    "id": 1
-  },
+  "edad": null,
   "energia": null,
   "especie": {
     "class": "server.Especie",
     "id": 1
   },
-  "fechaCreacion": "2015-10-11T15:27:56Z",
-  "latitud": 0.0,
-  "longitud": 0.0,
+  "fechaCreacion": "2015-10-22T01:54:05Z",
+  "latitud": -58.4621224,
+  "longitud": -34.6035515,
   "nombre": "Alerta1",
   "papelesAlDia": null,
   "proteccion": null,
-  "raza": {
-    "class": "server.Raza",
-    "id": 1
-  },
-  "sexo": {
-    "class": "server.Sexo",
-    "id": 1
-  },
-  "tamanio": {
-    "class": "server.Tamanio",
-    "id": 1
-  },
+  "raza": null,
+  "sexo": null,
+  "tamanio": null,
+  "tipoPublicacion": 1,
   "usuario": {
     "class": "server.Usuario",
     "id": 1
@@ -183,41 +159,27 @@
 [
   {
     "class": "server.Alerta",
-    "id": 2,
+    "id": 1,
     "castrado": null,
-    "color": {
-      "class": "server.Color",
-      "id": 1
-    },
+    "color": null,
     "compatibleCon": null,
     "distancia": 0.0,
-    "edad": {
-      "class": "server.Edad",
-      "id": 1
-    },
+    "edad": null,
     "energia": null,
     "especie": {
       "class": "server.Especie",
       "id": 1
     },
-    "fechaCreacion": "2015-10-11T15:41:31Z",
-    "latitud": 0.0,
-    "longitud": 0.0,
-    "nombre": "Alerta2",
+    "fechaCreacion": "2015-10-22T01:54:05Z",
+    "latitud": -58.4621224,
+    "longitud": -34.6035515,
+    "nombre": "Alerta1",
     "papelesAlDia": null,
     "proteccion": null,
-    "raza": {
-      "class": "server.Raza",
-      "id": 1
-    },
-    "sexo": {
-      "class": "server.Sexo",
-      "id": 1
-    },
-    "tamanio": {
-      "class": "server.Tamanio",
-      "id": 1
-    },
+    "raza": null,
+    "sexo": null,
+    "tamanio": null,
+    "tipoPublicacion": 1,
     "usuario": {
       "class": "server.Usuario",
       "id": 1
@@ -226,41 +188,30 @@
   },
   {
     "class": "server.Alerta",
-    "id": 3,
+    "id": 2,
     "castrado": null,
     "color": {
       "class": "server.Color",
-      "id": 1
+      "id": 12
     },
     "compatibleCon": null,
     "distancia": 0.0,
-    "edad": {
-      "class": "server.Edad",
-      "id": 1
-    },
+    "edad": null,
     "energia": null,
     "especie": {
       "class": "server.Especie",
       "id": 1
     },
-    "fechaCreacion": "2015-10-11T15:41:32Z",
-    "latitud": 0.0,
-    "longitud": 0.0,
-    "nombre": "Alerta3",
+    "fechaCreacion": "2015-10-22T01:54:24Z",
+    "latitud": -58.4621224,
+    "longitud": -34.6035515,
+    "nombre": "Alerta2",
     "papelesAlDia": null,
     "proteccion": null,
-    "raza": {
-      "class": "server.Raza",
-      "id": 1
-    },
-    "sexo": {
-      "class": "server.Sexo",
-      "id": 1
-    },
-    "tamanio": {
-      "class": "server.Tamanio",
-      "id": 1
-    },
+    "raza": null,
+    "sexo": null,
+    "tamanio": null,
+    "tipoPublicacion": 1,
     "usuario": {
       "class": "server.Usuario",
       "id": 1
