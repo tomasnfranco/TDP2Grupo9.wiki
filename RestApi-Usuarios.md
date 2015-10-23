@@ -5,12 +5,14 @@
 
 ## Parámetros:
 
-* facebookId = \<int\>
 * telefono = \<string\>
 * direccion = \<string\>
 
 ### Parámetros optativos (Por Defecto):
 
+* facebookId = \<int\>
+* email = \<string\>
+* password = \<string\>
 * username = \<string\> ("NEWBIE\<id\>")
 * latitud = \<int\> (0)
 * longitud = \<int\> (0)
@@ -42,7 +44,7 @@
 }
 ```
 
-# Login FB
+# Login
 
 * Url: */api/usuario/login*
 * Method: **POST**
@@ -50,6 +52,13 @@
 ## Parámetros:
 
 * facebookId = \<int\>
+
+o
+
+* email = \<string\>
+* password= \<string\>
+
+**Busca primero por facebookId y luego por mail así que no enviar ambos**
 
 ## Devuelve
 
