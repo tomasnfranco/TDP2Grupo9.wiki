@@ -1,6 +1,6 @@
 # Ofrecer Transito
 
-Uri: */api/publicacion/ofrezcoTransito*
+Uri: */api/publicacion/ofrezcoTransito*  
 Method: **POST**
 
 ## Parámetros
@@ -20,7 +20,7 @@ Estado 200 OK si esta todo bien
 
 # Cancelar Transito
 
-Uri: */api/publicacion/cancelarTransito*
+Uri: */api/publicacion/cancelarTransito*  
 Method: **POST**
 
 ## Parámetros
@@ -40,7 +40,7 @@ Estado 200 OK si esta todo bien
 
 # Concretar Transito
 
-Uri: */api/publicacion/concretarTransito*
+Uri: */api/publicacion/concretarTransito*  
 Method: **POST**
 
 ## Parámetros
